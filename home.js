@@ -478,7 +478,7 @@ document.getElementById('withdraw-btn')
 });
 
  
-
+// transaction button feature
 
 document.getElementById('transaction-button')
 .addEventListener('click', function(e){
